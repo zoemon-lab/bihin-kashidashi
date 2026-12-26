@@ -1,0 +1,27 @@
+{
+  "name": "ビヒンカシダシ｜備品の貸し出し（誰が・いつ・返却）",
+  "short_name": "ビヒンカシダシ",
+  "description": "備品：種類（プロジェクター・書画カメラ・デジカメ・タブレット・スピーカー・延長コード・ホワイトボードなど）、番号（1台ずつ）、置き場所、付属品（リモコン・ケーブル）、状態。貸す：先生（名簿からタップ）・期限（今日中／明日まで／日付）・用途・",
+  "id": "/bihin-kashidashi/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#9333ea",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
